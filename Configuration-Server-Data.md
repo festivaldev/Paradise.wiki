@@ -39,8 +39,8 @@ With this file, you can control which servers a client can connect to.
 
 | Key | Type | Default | Description |
 |---|---|---|---|
-| CommServer | Dictionary | See [#CommServer] | Defines the server for realtime communication (chat and notifications about new mails). |
-| GameServer | Array&lt;Dictionary&gt; | See [#GameServer] | Defines a list of game servers players can create matches on. |
+| CommServer | Dictionary | See [CommServer](#commserver) | Defines the server for realtime communication (chat and notifications about new mails). |
+| GameServer | Array&lt;Dictionary&gt; | See [GameServer](#gameserver) | Defines a list of game servers players can create matches on. |
 | IsEnabled | Bool | `true` | Used for checking a client's version, but currently unused in Paradise. |
 | WarnPlayer | Bool | `false` | Dito. |
 | EncryptionInitVector | String | `aaaabbbbccccdddd` | Init vector used for encrypting client-server messages using Rijndael. Unused in Paradise without legacy support. |
