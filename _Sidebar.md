@@ -9,6 +9,7 @@
 * [[Client|Configuration-Client]]
 * [[Server|Configuration-Server]]
 	* [[Setting up HTTPS/SSL|Configuration-Setting-up-HTTPS-SSL]]
+    * [[Server Data Configuration|Configuration-Server-Data]]
 
 **Building**
 * [[Requirements|Building-Requirements]]

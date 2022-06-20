@@ -4,7 +4,10 @@ For building each Paradise project, you'll need the following software:
 * Windows 7 or later (Windows 10 recommended)
 * Visual Studio 2019 or later (configured for **.NET Desktop Development**)
 
-Some projects also have additional dependencies, that for legal reasons cannot be redistributed. Copy the following files to `AssemblyReferences`:  
+Some projects also have additional dependencies, that for legal reasons cannot be redistributed.  
+These dependencies can be installed by running `InstallDependencies.bat`, for which you need [[UberStrike|Installation-Downloading-UberStrike]] and [Photon](https://dashboard.photonengine.com/en-US/download/photon-server-sdk_v4-0-29-11263.exe) to be installed.
+
+If for some reason you'd like to manually copy the dependencies, you can do so by copying the following files to `AssemblyReferences`:  
 * `<path to UberStrike>\UberStrike_Data\Managed`
     * Assembly-CSharp.dll
     * Assembly-CSharp-firstpass.dll

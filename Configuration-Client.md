@@ -1,5 +1,6 @@
 # Client Configuration
-This is a list of available client options, which can be configured in `<path to UberStrike>\UberStrike_Data\ParadiseSettings.Client.xml`.
+This is a list of available client options, which can be configured in `<path to UberStrike>\UberStrike_Data\ParadiseSettings.Client.xml`.  
+You should only ever need to edit this config file if you intend to play on any server other than the official Paradise server(s).
 
 | Key | Type | Default | Description |
 |---|---|---|---|

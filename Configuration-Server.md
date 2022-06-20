@@ -20,6 +20,6 @@ If no such file exists, default values are used instead.
 |---|---|---|---|
 | compositeHashes | Array&lt;String&gt; | `[]` | Used for heartbeat data calculation. Still don't know what this is used for. |
 | junkHashes | Array&lt;String&gt; | `[]` | Dito |
-| webServiceBaseUrl | String | `https://localhost:5053/2.0` | Used by the realtime server to connect to the web service API. If both the Web Services and the Realtime server are running on the same machine, this can be left at default. Otherwise, you need to replace `localhost` with the IP address or FQDN of the server the Web Services are running on.
+| webServiceBaseUrl | String | `https://localhost:8080/2.0` | Used by the realtime server to connect to the web service API. If both the Web Services and the Realtime server are running on the same machine, this can be left at default. Otherwise, you need to replace `localhost` with the IP address or FQDN of the server the Web Services are running on.
 | heartbeatInterval | Int | `5` | The interval in which to send heartbeat checks to clients
 | heartbeatTimeout | Int | `5` | The initial timeout to wait after client connection to send heartbeat checks
