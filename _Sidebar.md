@@ -16,4 +16,5 @@
 * [[Building the project|Building]]
 
 **Other**
+* [[Prefabs]]
 * [[Legacy Support]]

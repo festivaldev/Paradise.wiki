@@ -26,9 +26,9 @@
                 * UnityEngine.dll
 * Copy the contents of `<path to Photon>/Photon-OnPremise-Server-SDK_v4-0-29-11263/deploy/bin_Win64/` (or `bin_Win32` if you're running a 32-bit system) into the `photon` directory
 * _Optional_: If you have a Photon license, you may copy it into the `photon` directory. If you do not add any license, you will be limited to 20 concurrent players.
-* Install the Paradise Windows Service by running `Paradise.WebServices/InstallParadiseService.bat` as an administrator. The service will be started automatically.
-    * To uninstall the service, simply run `DeleteParadiseService.bat` as an administrator
-* _Optional_: Run `Paradise.WebServices/Paradise.WebServices.GUI.exe`.  
+* Install the Paradise Windows Service by running `Paradise.WebServices/Paradise.WebServices.exe` with the `--install` parameter as an administrator. The service will be started automatically.
+    * To uninstall the service, simply run `Paradise.WebServices/Paradise.WebServices.exe` with the `--uninstall` parameter as an administrator
+* _Optional_: Run `Paradise.WebServices/Paradise.WebServices.exe` without any parameters to launch the tray application.  
 A UberStrike icon will appear in your system tray, allowing you to control each service, the file server (used for map icons and client updates) and the database connection.
 
 ### Firewall

@@ -16,12 +16,12 @@ Each Paradise component (Client, Web Services and Realtime Applications) is link
 
 ## Client
 
-Building the client binaries is done using the `Paradise.Client.Bootstrap` project, located inside the `Client` group. This will build both the bootstrap and the actual Paradise client and copy it to both `build\client\win32` and - for ease of development - to your local UberStrike directory. You may need to adapt this path to your local UberStrike directory.  
+Building the client binaries is done using the `Paradise.Client.Bootstrap` project, located inside the `Client` group. This will build both the bootstrap and the actual Paradise client and copy it to both `build\client` and - for ease of development - to your local UberStrike directory. You may need to adapt this path to your local UberStrike directory.  
 This second post-build job is optional and can be disabled by removing the build event scripts of both `Paradise.Client` and `Paradise.Client.Bootstrap` (right-click on a project → Properties → Build Events → Post-build event command line).
 
 ## Web Services
 
-The Paradise Web Services are compiled using the `Paradise.WebServices.ServiceHost` project in the `WebServices` group. If you'd like to compile the optional tray application used to control the Windows service, you can do so by building the `Paradise.WebServices.GUI` project. The compiled binaries for both projects are placed in `build\server\Paradise.WebServices`.
+The Paradise Web Services are compiled using the `Paradise.WebServices` project in the `Web Services` group. The projec includes the console application, the Windows service used for running in the background and the tray applicaion. The compiled binaries are then placed in `build\server\Paradise.WebServices`.
 
 For running the Web Services locally for testing purposes, see [[Server Installation|Installation-Server]].
 

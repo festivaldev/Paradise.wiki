@@ -1,5 +1,7 @@
 # Legacy Support
 
+> :information_source: This guide refers to Paradise 1.x only. Paradise 2.x (aka. the New Eden update) currently does not ship with legacy support, which will be added again in the future.
+
 Paradise includes limited support for getting legacy versions of UberStrike HD (such as [4.3.8](http://web.archive.org/web/20121101205430/http://static.cmune.com/UberStrike/Client/UberStrike-4.3.8-Setup.exe), [4.3.9](http://web.archive.org/web/20121127142747/http://static.cmune.com/UberStrike/Client/UberStrike-4.3.9-Setup.exe) and [4.3.10.1](http://web.archive.org/web/20130131044157/http://static.cmune.com/UberStrike/Client/UberStrike-4.3.10.1-Setup.exe)) to run. This includes the main menu, the shooting range and a range of maps to explore.
 
 To enable legacy support, replace the following lines of code with the code below in `Paradise.WebServices.ServiceHost\ParadiseService.cs` (starting at line 73):

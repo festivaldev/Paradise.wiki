@@ -33,3 +33,8 @@ To download UberStrike, you can use either Steam or [DepotDownloader](https://gi
     * Windows: `.\DepotDownloader.exe -app 291210 -depot 291212 -username <user>`
     * macOS: `.\DepotDownloader.exe -app 291210 -depot 291211 -username <user>`
 * The downloaded files are located in `<path to DepotDownloader>\depots\29221x\696170`
+
+## If you already have UberStrike installed...
+
+... because you have been playing on a different server, right-click on UberStrike in your Steam Library, select Properties → Local Files → Verify integrity of game files. This way you'll undo any previous patching and have clean game files at hand.  
+This will **not** reset your progress on any other server (hopefully), and once you'd like to play on those servers again, verify your game files again, reinstall their patches and you should be good to go.
