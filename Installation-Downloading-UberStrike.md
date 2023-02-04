@@ -1,17 +1,18 @@
 # Downloading UberStrike
 
-As of May 2022, it's still possible to download UberStrike from Steam, although it's not listed on the Store anymore.  
+As of Februaray 2023, it's still possible to download UberStrike from Steam, although it's not listed on the Store anymore.  
 To download UberStrike, you can use either Steam or [DepotDownloader](https://github.com/SteamRE/DepotDownloader).
 
 > :information_source: Paradise only supports the current Steam build of UberStrike (v4.7.1). Basic support for legacy versions (such as v4.3.10.1) is included, but incomplete and unsupported (see [[Legacy Support]]).
+
+> :information_source: In case UberStrike's files are removed for good on the Steam servers, we have put together the [UberStrike Archive](https://archive.org/details/uberstrike-archive) containing the latest Steam builds for Windows and macOS, as well as Windows installers for legacy versions (v4.3.8, v4.3.9 and v4.3.10-1).
 
 > :warning: UberStrike is a 32-bit only application and **WILL NOT** run on macOS Catalina (10.15) or later.
 
 ## Using the `steam://` protocol
 
-* Open a browser window
+* Open a browser window or the Windows "Run" dialog (Windows + R)
     * Using a browser window is supported on both Windows and macOS
-    * If you're running Windows, you can also use a "Run" dialog (Windows + R)
 * Enter `steam://install/291210` and hit Enter
 * Confirm the installation location in Steam and wait until the download is finished
 

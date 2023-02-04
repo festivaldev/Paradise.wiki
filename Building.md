@@ -6,7 +6,7 @@ To begin building Paradise and its components, prepare the project as described 
 
 * Clone this repository
 * Make sure required assemblies have been copied to `AssemblyReferences` (as per [[Building Requirements]])
-* Open `Paradise.sln` using Visual Studio 2019 or later`
+* Open `Paradise.sln` using Visual Studio 2019 or later
 * If not done automatically, restore the missing NuGet packages by right-clicking the root node ("Paradise") inside the Solution Explorer and selecting **Restore NuGet Packages**
 
 Once the solution is opened in Visual Studio, make sure to select the "Release" build scheme (next to the green "play" symbol in the toolbar).  

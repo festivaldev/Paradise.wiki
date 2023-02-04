@@ -282,7 +282,7 @@ In addition to the basic item structure, Gear Items have the following propertie
 
 | Key | Type | Description |
 |---|---|---|
-| PrefabName | String | The name of the [[prefab|Prefabs]] to use (includes models, materials, animations, etc-.) |
+| PrefabName | String | The name of the prefab to use (includes models, materials, animations, etc-.) |
 | ArmorPoints | Number | The amount of armor points to add to a players armor capacity (limited to 200 AP total) |
 
 #### Quick Items
@@ -290,8 +290,10 @@ In addition to the basic item structure, Quick Items have the following properti
 
 | Key | Type | Description |
 |---|---|---|
-| PrefabName | String | The name of the [[prefab|Prefabs]] to use (includes models, materials, animations, etc-.) |
+| PrefabName | String | The name of the prefab to use (includes models, materials, animations, etc-.) |
 | CustomProperties | Dictionary&lt;CustomProperty, Number&gt; | Custom properties to add to this item. Used for total available amount of Spring Grenades (`Amount`) and time required to recharge (`RechargeTime`) |
+
+[[List of prefabs|Prefabs]
 
 #### Weapons
 In addition to the basic item structure, Weapon Items have the following properties:
