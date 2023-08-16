@@ -1,20 +1,43 @@
-**Installation**
+#### Client
+* [[Downloading UberStrike|ClientDownloadingUberStrike]]
+* [[Installing Paradise|ClientInstallingParadise]]
+* [[Client Configuration|ClientConfiguration]]
+    * [[Discord Rich Presence|ClientDiscordRPC]]
 
-* [[Downloading UberStrike|Installation-Downloading-UberStrike]]
-* [[Client|Installation-Client]]
-* [[Server|Installation-Server]]
+***
 
-**Configuration**
+#### Server
+* [[Server Setup|ServerSetup]]
+* [[Server Configuration|ServerConfiguration]]
+    * [[Service Configuration|ServerServiceConfiguration]]
+    * [[HTTPS/SSL|ServerSSLSetup]]
+    * [[Automatic Client Updates|ServerAutoUpdates]]
+    * [[Setting up Multi-Server|ServerMultiServerSetup]]
+* [[Commands|ServerCommands]]
+* [[Tray Application|ServerTrayApplication]]
+* [[Discord Bot Integration|ServerDiscordBotIntegration]]
+* [[Legacy Support|ServerLegacySupport]]
 
-* [[Client|Configuration-Client]]
-* [[Server|Configuration-Server]]
-	* [[Setting up HTTPS/SSL|Configuration-Setting-up-HTTPS-SSL]]
-    * [[Server Data Configuration|Configuration-Server-Data]]
+***
 
-**Building**
-* [[Requirements|Building-Requirements]]
-* [[Building the project|Building]]
+#### For Developers
+* [[Building Requirements|BuildingRequirements]]
+* [[Building Paradise from source|BuildingFromSource]]
+    * [[Client|BuildingClient]]
+        * [[Discord Rich Presence|BuildingDiscordRPC]]
+    * [[Web Services|BuildingWebServices]]
+        * [[Discord Bot Integration|BuildingWebServicesBot]]
+        * [[Legacy Services|BuildingLegacyServices]]
+    * [[Realtime Server|BuildingRealtime]]
 
-**Other**
-* [[Prefabs]]
-* [[Legacy Support]]
+***
+
+#### Cmune Specialities
+* [[uberdaemon]]
+* [[uberheartbeat]]
+
+***
+
+#### Other
+* [[uberstrike Protocol|uberstrikeProtocol]]
+* [[List of Prefabs|Prefabs]]
